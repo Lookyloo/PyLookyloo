@@ -40,7 +40,7 @@ lookyloo = 'pylookyloo:main'
 
 [project.optional-dependencies]
 docs = ["sphinx (>=9.2.0) ; python_version >= \"3.13\""]
-examples = ["pylacus (>=1.28.1)"]
+examples = ["pylacus (>=1.28.2)"]
 
 [tool.poetry.group.dev.dependencies]
 mypy = "^2.4.1"
