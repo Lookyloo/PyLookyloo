@@ -5,7 +5,7 @@ description = "Python CLI and module for Lookyloo"
 authors = [
     {name="Raphaël Vinot", email="raphael.vinot@circl.lu"}
 ]
-license = "GPL-2.0-or-later"
+license = "BSD-3-Clause"
 readme = "README.md"
 requires-python = ">=3.11,<3.16"
 
